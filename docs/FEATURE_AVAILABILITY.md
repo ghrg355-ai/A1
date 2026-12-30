@@ -170,3 +170,19 @@ O. REQUIREMENT-BASED FORMS, JOB DISCOVERY AND CREDIBILITY CHECKS
 [NOT_STARTED] Research internet claims and assess them as well-supported, likely true, partly true, misleading, unverified, disputed, contradicted or outdated.
 [NOT_STARTED] Cross-check primary and independent sources, dates, context and contradictory evidence; provide citations and explain uncertainty.
 [NOT_STARTED] Adapt research output to the user's requested format, audience and depth.
+
+
+
+P. USER-DIRECTED DEVICE CONTROL, SECURITY CHECKS AND CLEANUP
+[NOT_STARTED] Device capability map by Android version, manufacturer, permissions, APIs and policy limitations.
+[NOT_STARTED] Voice/text control of supported device functions and settings through official Android mechanisms.
+[NOT_STARTED] Safe handoff to system settings when Android requires user confirmation or permission grant.
+[NOT_STARTED] User-triggered device health and security inspection using permitted platform signals and trusted security integrations.
+[NOT_STARTED] Malware assessment distinguishes confirmed detection, provider warning, suspicious indicator, heuristic suspicion and no issue detected.
+[NOT_STARTED] Scan coverage and inaccessible areas disclosed; no unsupported claim that device is virus-free.
+[NOT_STARTED] Storage analysis and cleanup candidate identification within Android scoped-storage and app sandbox rules.
+[NOT_STARTED] Cleanup preview showing targets, location, size, reason and reversibility where available.
+[NOT_STARTED] Safe cleanup of Hey Assistant cache/temp files and user-approved files through supported Android interfaces.
+[NOT_STARTED] Explicit approval before deleting user files, uninstalling apps or changing security-sensitive settings.
+[NOT_STARTED] Post-action verification, partial-failure reporting and Emergency Stop handling.
+[NOT_STARTED] No root requirement, lock-screen bypass, silent permission grant, cross-app sandbox access or silent system-file deletion.
