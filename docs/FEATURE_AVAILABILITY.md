@@ -137,3 +137,19 @@ M. RECOVERED REQUIREMENTS FROM EARLIER CONVERSATIONS
 [NOT_STARTED] Background execution policy separating backend jobs from Android device-bound work, with required notifications and checkpoint recovery.
 [NOT_STARTED] Account-linked entitlement restoration, multi-device policy, access-key revocation/expiry and reinstall continuity.
 [NOT_STARTED] Independently verified save status for Hey Assistant library and Android device destination.
+
+
+N. MULTI-APPLICATION ACCESS, EMERGENCY STOP AND VISUAL EXPORT
+[NOT_STARTED] Multi-application integration registry with per-app capabilities, permissions, authentication and limitations.
+[NOT_STARTED] User-approved access to supported Android applications using official APIs, intents, connectors and permitted automation.
+[NOT_STARTED] Per-integration enable/disable/revoke controls and safe manual takeover for unsupported apps.
+[NOT_STARTED] Cross-application task continuity, checkpoints, action history and verification.
+[NOT_STARTED] Prominent Emergency Stop independent of voice/model interpretation.
+[NOT_STARTED] Emergency Stop halts local capture/playback, blocks new actions, cancels queued work and signals active agents/tools.
+[NOT_STARTED] Offline emergency-stop handling with honest remote-cancellation-pending status.
+[NOT_STARTED] No automatic resume after emergency stop; explicit user restart required.
+[NOT_STARTED] Emergency-stop summary and audit trail.
+[NOT_STARTED] Visual explanation export to editable PPTX.
+[NOT_STARTED] Visual explanation export to MKV video with requested narration/caption tracks.
+[NOT_STARTED] Export pipeline, format/stream validation, progress, cancellation and file-library metadata.
+[NOT_STARTED] PPTX/MKV export tests including interruption, low storage, corrupted output and playback validation.
