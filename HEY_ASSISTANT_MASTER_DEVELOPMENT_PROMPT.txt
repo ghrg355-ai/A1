@@ -892,6 +892,8 @@ A. COMMUNICATE AND UNDERSTAND
 
 B. RESEARCH AND LEARN
 - Research topics across the web, academic sources, GitHub, documents and supported data sources.
+- Find current job openings and recruitment notices matching the user's stated criteria, prioritizing official employer and recruitment-authority sources.
+- Assess whether internet claims, notices, offers and information are supported, contradicted, misleading, outdated or unverified, and explain the evidence.
 - Organize a topic into questions and subtopics, compare sources, verify claims, identify disagreements and show citations.
 - Explain subjects at a selected depth for students, professionals and researchers.
 - Teach with examples, diagrams, charts, tables, timelines, maps and narrated visual explanations where appropriate.
@@ -909,6 +911,7 @@ D. COMPLETE TASKS AND WORKFLOWS
 - Schedule reminders and supported workflows without inventing dates or commitments.
 
 E. WORK WITH FORMS AND DOCUMENTS
+- Find the correct form or application from the user's stated requirement and fill it in a browser or supported application, subject to permissions and supported controls.
 - Understand supported online and document-based forms.
 - Extract relevant information from user-approved profiles and documents.
 - Map data to fields, identify missing or conflicting information and validate entries.
@@ -1308,3 +1311,64 @@ END OF RECOVERED REQUIREMENTS
 - Confirm export does not remove or alter the original visual explanation or its research evidence.
 
 END OF MULTI-APPLICATION AND VISUAL EXPORT REQUIREMENTS
+
+
+======================================================================
+40. REQUIREMENT-BASED FORM FILLING, JOB DISCOVERY AND CLAIM VERIFICATION
+======================================================================
+
+40.1 Requirement-based form and application filling
+- The user may describe in natural language which form or application they need completed and why. Examples include job applications, education/admission, examinations, scholarships, government services, registrations, travel, customer services and other supported categories.
+- Identify the intended organization, form name/category, purpose, official destination and applicable application period from the user's request and current research.
+- Search for the correct official form or application page when the destination is not supplied. Distinguish official portals from agents, advertisements, lookalike domains and third-party services.
+- Fill supported forms in a browser or supported Android application, depending on the actual form location and permitted integration capability.
+- Before entering personal information, show the identified destination and request any necessary confirmation. Use only information the user provides or explicitly authorizes from their profile, vault or documents.
+- Map fields semantically, including equivalent labels and supported input types. Handle text fields, dates, dropdowns, radio buttons, checkboxes, uploads and validation messages where supported.
+- Do not invent missing facts, qualifications, marks, experience, declarations, identity details or document contents. Mark missing or ambiguous fields and ask the user.
+- Explain eligibility and document requirements separately from data-entry completion. Do not imply that filling a form means the application has been submitted or accepted.
+- Before final submission, display a review of the organization, form, entered details, uploaded documents, fees if any, declarations and consequences. Obtain explicit user approval for consequential submission.
+- Let the user take over at authentication, CAPTCHA, OTP, payment, declaration or unsupported application steps. Never ask the user to disclose passwords, PINs, CVVs or OTPs in assistant chat.
+- After submission, verify the portal's actual confirmation page/reference/receipt. Report draft, saved, submitted, payment-pending, rejected or confirmed states accurately.
+- If the destination is an app that is not supported, explain the limitation and provide the official app/site or a manual handoff rather than pretending to control it.
+
+40.2 Job and recruitment updates
+- On request, search for current job vacancies and recruitment notifications matching criteria stated by the user, such as role, sector, location, education/qualification, experience, age criteria where relevant, salary range, work mode, employer and application deadline.
+- Search official employer career pages, government recruitment portals, public service commissions, recognized recruitment bodies and the original notification/document first. Use job aggregators only as discovery leads unless independently corroborated.
+- For each result, show employer/recruiting authority, job title, location, qualification/eligibility, experience, pay information if officially stated, number of vacancies if stated, publication date, last date, application fee if stated, official apply/notification link and the date checked.
+- Clearly distinguish an active vacancy from an expired, upcoming, archived, withdrawn or unconfirmed notice. Do not present an old notification as a current opening.
+- Cross-check critical details against the official notification. If only a secondary source is available, label the result as not yet confirmed and do not describe it as an official opening.
+- Warn about recruitment fraud indicators, including requests for unofficial payments, personal bank transfers, suspicious domains, guaranteed jobs, unverifiable contacts or requests for sensitive credentials. Do not declare an opportunity fraudulent without evidence; explain the indicators and uncertainty.
+- Job alerts or recurring monitoring must be explicitly requested and user-configured. Do not assume proactive monitoring is enabled. Let the user control frequency, categories, locations, quiet hours and notification settings.
+- The assistant may help prepare a CV, cover letter or application answers using verified user-approved information, but must not fabricate credentials or experience. Final application submission requires user review and approval.
+
+40.3 Internet research and credibility assessment
+- When the user asks about a topic, news item, offer, job notice, product claim, viral post, message, website or other information, research the relevant claim using current internet sources when freshness or verification matters.
+- Identify the exact claim being assessed. Separate factual claims, opinions, predictions, advertisements and interpretations.
+- Prefer primary and authoritative evidence appropriate to the subject: official government or institutional publications, original research, legal/regulatory documents, company announcements, original datasets and direct statements. Use reputable independent reporting and subject-matter sources for corroboration and context.
+- Check publication date, event date, update date, source ownership, original context, author expertise, methodology and whether the cited evidence actually supports the claim.
+- Seek independent corroboration for important claims. Multiple websites repeating one original unverified report do not count as independent confirmation.
+- Look for contradictory evidence, missing context, manipulated media, misleading headlines, outdated information, impersonation, conflicts of interest and unsupported causal claims.
+- Use media verification methods where available; do not claim an image/video is authentic or manipulated unless the available evidence supports that conclusion.
+- Give a clear assessment using calibrated labels:
+  * VERIFIED / WELL-SUPPORTED — strong direct evidence and appropriate corroboration support the claim.
+  * LIKELY TRUE — evidence supports it, but some independent confirmation or detail is missing.
+  * PARTLY TRUE / MISSING CONTEXT — a portion is accurate but the overall impression is incomplete or misleading.
+  * MISLEADING — wording, framing or omitted context creates a materially false impression.
+  * UNVERIFIED — available evidence is insufficient to confirm or refute it.
+  * DISPUTED — credible sources or evidence conflict.
+  * FALSE / CONTRADICTED — reliable evidence directly contradicts the claim.
+  * OUTDATED — it may once have been accurate but is no longer current.
+- These labels describe the evidence found, not absolute certainty. Explain the reasoning, what is known, what is unknown and what evidence would change the assessment.
+- Provide source links, publication dates and the date checked. Distinguish direct evidence from secondary reporting and the assistant's interpretation.
+- Never say that something is true merely because it appears in search results or is repeated widely. Never call something fake solely because a source is unfamiliar or absent from one search.
+- For high-impact topics such as health, law, finance, safety, elections or public emergencies, use a higher evidence threshold, state limitations clearly and avoid replacing qualified professional or official guidance.
+- If evidence is insufficient, say "I cannot verify this yet" rather than guessing. Ask the user for the original link, screenshot or document only when it would materially help.
+
+40.4 Research output and user interaction
+- The user may ask for a short answer, detailed explanation, comparison, checklist, report, visual explanation, presentation or another supported output format.
+- Adapt research depth and presentation to the user's stated purpose and audience.
+- Show a concise conclusion first, followed by supporting evidence, source links, contradictions, limitations and practical next steps where relevant.
+- For job searches, prioritize actionable vacancy details and official application routes. For form filling, prioritize the correct form, required information, validation and user approval. For claim checks, prioritize the exact verdict and evidence.
+- Preserve source provenance so the user can inspect why a conclusion was reached.
+
+END OF REQUIREMENT-BASED FORMS, JOB DISCOVERY AND CLAIM VERIFICATION
