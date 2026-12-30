@@ -955,6 +955,9 @@ K. SHOP AND COMPARE SAFELY
 
 L. CHECK DEVICE STATUS
 - Run user-requested diagnostics using information and APIs the platform makes available.
+- Help control supported device functions and settings according to the user's instruction, permission grants, Android version, manufacturer restrictions and available APIs.
+- Help inspect storage usage, identify app cache and temporary files that can safely be cleared, and guide or perform supported cleanup after showing what will be removed.
+- Help assess possible malware or unwanted applications using permitted app/security signals and trusted security integrations; explain findings and recommend safe remediation.
 - Report observed device/app/network/performance conditions, test time, limitations and recommendations.
 - Never claim access to inaccessible device information or make system changes without approval.
 
@@ -1372,3 +1375,61 @@ END OF MULTI-APPLICATION AND VISUAL EXPORT REQUIREMENTS
 - Preserve source provenance so the user can inspect why a conclusion was reached.
 
 END OF REQUIREMENT-BASED FORMS, JOB DISCOVERY AND CLAIM VERIFICATION
+
+
+======================================================================
+41. USER-DIRECTED DEVICE CONTROL, SECURITY CHECKS AND STORAGE CLEANUP
+======================================================================
+
+41.1 User-directed device control
+- The user may ask Hey Assistant to perform supported actions on their own Android device through natural voice or text instructions.
+- The product goal is broad, practical device assistance across supported device functions, settings, applications, connectivity, storage, notifications and workflows. Do not describe this as unrestricted operating-system, root or kernel access.
+- Maintain a capability map by Android version, manufacturer/device model, permission, API, app integration and policy restriction.
+- Use official Android APIs, documented settings panels/intents, app-specific APIs and user-approved integrations. Where Android requires the user to confirm a setting change or grant a permission, open the appropriate system interface and let the user complete that step.
+- Examples of supported actions where the platform permits them include opening settings pages, checking connectivity status, managing assistant-controlled audio/session settings, launching apps, inspecting available storage information, managing Hey Assistant's own files/cache, and guiding the user through supported device settings.
+- Do not silently toggle protected settings, grant permissions, install unknown packages, disable security protections, change device-owner policies, bypass lock screens or access controls, or obtain root privileges.
+- Do not claim the assistant can control every device feature or every third-party app. If an action is blocked by Android, OEM restrictions, missing permission or unsupported app integration, explain the reason and offer a user-operated route.
+- Require confirmation before disruptive or security-sensitive actions such as changing connectivity, removing apps, changing permissions, clearing user data or altering system settings.
+- Keep an action history and verify the resulting device state where the platform exposes reliable confirmation.
+
+41.2 Device health and malware assessment
+- Offer a user-initiated security/health check using only permitted Android APIs, installed-app metadata available to the app, user-provided files, platform security signals and trusted security-provider integrations.
+- Check for indicators such as suspicious or unknown installed apps, risky permission combinations, known package reputation where an authorized service exists, potentially harmful downloaded files when the user selects them, unusual app behaviour only where reliable telemetry is available, and relevant Android/Google Play security warnings exposed to the app.
+- Prefer Google Play Protect and reputable security-provider integrations for malware scanning. Do not claim to replace the operating system's security tools or a dedicated mobile security product.
+- Do not scan private app sandboxes or other applications' data without a lawful, platform-permitted mechanism and explicit authorization.
+- Distinguish confirmed detection, provider warning, suspicious indicator, heuristic suspicion and no issue detected. Explain the source and confidence of each finding.
+- Never state that a device is virus-free merely because a limited scan found nothing. Explain scan coverage and inaccessible areas.
+- For suspected malware, provide safe next steps such as reviewing the app's permissions, using Play Protect or a trusted security tool, uninstalling a confirmed unwanted app through Android's supported interface, updating Android/apps and contacting the device vendor or qualified support when needed.
+- Do not automatically quarantine, disable or uninstall an app, delete files or change security settings without showing the target and obtaining explicit user approval.
+- Never download or execute untrusted "cleaner", APK, antivirus or remediation packages on the user's behalf.
+
+41.3 Junk, cache and temporary-file cleanup
+- Analyse available storage categories and identify cleanup candidates that Android and the app are permitted to inspect.
+- Distinguish Hey Assistant's own cache/temp files, app-specific cache exposed through supported APIs, user-selected downloads/media/documents, duplicate files where reliably identified, and protected system or other-app data that cannot be accessed.
+- Present a cleanup preview with file/category, location where available, size, reason for recommendation and whether the action is reversible.
+- Offer safe cleanup of Hey Assistant's own cache and temporary working files. For user files, ask the user to select or approve the exact items before deletion.
+- Use Android's supported storage-management interfaces and Storage Access Framework/MediaStore where applicable. Respect scoped storage and application sandbox boundaries.
+- Do not promise to clean all junk or temporary files across the entire device. Do not bypass Android restrictions or delete system files, app data, downloads, photos or documents silently.
+- Before permanent deletion, show the items and total size and obtain explicit confirmation. Prefer trash/recycle-bin or recoverable deletion where supported.
+- After cleanup, verify the reported storage change where the operating system exposes reliable measurements. Report items skipped, inaccessible or not actually removed.
+- Never use deceptive claims such as "100% faster", "all viruses removed" or "complete device clean".
+
+41.4 Device maintenance interaction
+- The user may request a one-time device check, a specific maintenance action or a guided explanation.
+- Present findings in a readable report: device information available, scan/inspection scope, findings, severity, evidence, recommended action, required permissions, limitations and date checked.
+- Separate informational checks from actions that modify the device.
+- Let the user approve each material cleanup, uninstall, permission or settings change. Do not bundle unrelated destructive actions into one approval.
+- Emergency Stop must halt assistant-controlled automation and prevent additional queued device actions. It cannot guarantee reversal of a setting change or deletion already completed.
+- Preserve user privacy: minimize collection, do not upload personal files for scanning unless necessary and explicitly approved, and do not retain scan contents beyond the declared purpose.
+
+41.5 Acceptance criteria for device control and maintenance
+- Verify supported actions on documented Android versions and device models; unsupported actions must fail safely with an explanation.
+- Confirm the assistant cannot silently grant itself permissions, bypass the lock screen, obtain root or cross app sandbox boundaries.
+- Verify malware findings are labelled according to actual provider/signature/heuristic evidence and scan coverage.
+- Test false positives, unknown apps, inaccessible app data, offline security-provider states and unavailable Play Protect status.
+- Verify cleanup preview accurately identifies targets and sizes where available.
+- Confirm no user files, app data or protected system files are removed without explicit item-level approval.
+- Verify cleanup results and report partial failures honestly.
+- Test cancellation/Emergency Stop during a scan or cleanup operation and ensure no new actions begin afterward.
+
+END OF USER-DIRECTED DEVICE CONTROL AND MAINTENANCE REQUIREMENTS
