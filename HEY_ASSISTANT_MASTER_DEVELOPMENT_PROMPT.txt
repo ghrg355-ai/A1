@@ -1,10 +1,10 @@
 HEY ASSISTANT
-MASTER PRODUCT REQUIREMENTS & DEVELOPMENT PROMPT
+MASTER PRODUCT CAPABILITY SPECIFICATION
 Version: 1.1 (corrected after repository audit)
 Repository: ghrg355-ai/A1
 Primary platform: Android
 Product category: Voice-first, multimodal personal AI assistant
-Document purpose: Authoritative project brief for product analysis, architecture, implementation, testing and release.
+Document purpose: Describe the user-visible capabilities, behaviour, safeguards and outputs Hey Assistant is intended to provide. This is a product capability specification, not a development roadmap.
 Current baseline: documentation-only repository; no Android app or backend implementation has been verified. All capabilities below are target requirements until implementation evidence is recorded.
 
 ======================================================================
@@ -37,7 +37,7 @@ Never claim an action, test, file, purchase, submission, integration or device c
 - Repository visibility was observed as PUBLIC during the 2026-12-30 audit. Do not describe it as private. The owner may change it to private in GitHub settings if desired; do not change visibility without explicit owner approval. Never commit secrets or private user data.
 - Do not publish a deployment, package, release or public demo without explicit approval.
 - Do not commit secrets, API keys, tokens, passwords, certificates, private user data or production credentials.
-- Maintain a project requirements document, architecture records, phase checklist, test evidence and known-limitations register.
+- Maintain product requirements, capability status, test evidence and known-limitations records. Do not use this specification as a development roadmap.
 - Use actual repository changes and verifiable commit evidence; do not report plans as completed work.
 
 2.2 Research before implementation
@@ -880,78 +880,95 @@ For every phase, define:
 A mock, stub, fixture or simulated test must be labelled as such. Never describe it as a live-provider or real-device test.
 
 ======================================================================
-28. DEVELOPMENT ROADMAP AND PHASE GATES
+28. USER-VISIBLE CAPABILITY SUMMARY
 ======================================================================
 
-Execute in dependency-aware stages. The following 56 phases are the master roadmap; split into smaller tasks as needed without losing traceability.
+Hey Assistant is intended to let a user do the following through natural voice or text instructions, subject to supported devices, permissions, integrations, service availability and user approval:
 
-01 Existing repository and project audit.
-02 Requirements analysis and acceptance criteria.
-03 GitHub/source/licence/security research.
-04 Architecture, data model and API contracts.
-05 UI/UX design system and interaction prototypes.
-06 Android application foundation.
-07 Authentication and account management.
-08 Subscriptions, entitlements and access keys.
-09 Six effort modes.
-10 Voice communication foundation.
-11 Voice AI intelligence.
-12 Task management.
-13 Multi-agent orchestration.
-14 Skills, tools and permission gateway.
-15 Browser automation foundation.
-16 Application integrations.
-17 Shopping and order workflows.
-18 Camera foundation.
-19 Image, OCR and document intelligence.
-20 Video intelligence.
-21 Device diagnostics.
-22 Research engine.
-23 Memory architecture and policies.
-24 Short-term and working memory.
-25 Long-term, episodic and semantic memory.
-26 Procedural and project memory.
-27 Memory retrieval and conflict resolution.
-28 Decision-making engine.
-29 Planning, risk and resource evaluation.
-30 Advanced browser and session management.
-31 Form recognition and field mapping.
-32 Document-based form autofill.
-33 Form validation and submission approval.
-34 Personal information vault.
-35 Visual explanation engine.
-36 Floating Focus Mode.
-37 Voice and visual synchronization.
-38 Video-like presentation engine.
-39 Document and media generation.
-40 File management and storage.
-41 Floating file-management interface.
-42 Background execution and recovery.
-43 Calendar and scheduling.
-44 Email and communication integrations.
-45 Personal knowledge management.
-46 Proactive intelligence and notifications (optional, user-controlled).
-47 AI tutor and learning progress.
-48 Reusable workflow builder.
-49 Multilingual intelligence.
-50 Audit, rollback and recovery.
-51 Administration panel.
-52 iOS-compatible architecture and platform assessment.
-53 Security and privacy validation.
-54 Performance and resource optimization.
-55 Complete end-to-end testing.
-56 Release preparation.
+A. COMMUNICATE AND UNDERSTAND
+- Talk naturally with the assistant, or use text when voice is off or unavailable.
+- Choose supported languages and voices, interrupt speech, pause/resume sessions and view transcripts.
+- Combine voice, text, camera, images, video and documents in one task.
 
-Phase gates:
-GATE A: Audit and requirements approved before architecture lock.
-GATE B: Architecture, threat model, licences and design approved before core implementation.
-GATE C: Core account, security, task and permission foundation verified before autonomous tool execution.
-GATE D: Research, browser, forms and memory individually tested before cross-agent workflows.
-GATE E: File and media pipelines validated before claiming production output support.
-GATE F: Device and background behaviour tested on real devices before release claims.
-GATE G: Security, privacy, accessibility, performance and end-to-end acceptance passed before release.
+B. RESEARCH AND LEARN
+- Research topics across the web, academic sources, GitHub, documents and supported data sources.
+- Organize a topic into questions and subtopics, compare sources, verify claims, identify disagreements and show citations.
+- Explain subjects at a selected depth for students, professionals and researchers.
+- Teach with examples, diagrams, charts, tables, timelines, maps and narrated visual explanations where appropriate.
 
-Do not force a phase to be marked complete because a later phase has started. Record partial, blocked and deferred status honestly.
+C. USE SUPPORTED APPS AND THE BROWSER
+- Search websites, navigate pages, read information, compare results, interact with supported controls and handle files.
+- Work across supported Android apps using permitted integrations, APIs, intents, connectors or approved automation.
+- Continue a multi-app task with shared task context and action history.
+- Hand control back to the user when an app or action is unsupported or requires direct user authentication.
+
+D. COMPLETE TASKS AND WORKFLOWS
+- Create and manage multi-step tasks from voice or text.
+- Plan steps, coordinate specialist capabilities, track progress, handle supported failures and verify results.
+- Pause, resume, stop, cancel or take over tasks.
+- Schedule reminders and supported workflows without inventing dates or commitments.
+
+E. WORK WITH FORMS AND DOCUMENTS
+- Understand supported online and document-based forms.
+- Extract relevant information from user-approved profiles and documents.
+- Map data to fields, identify missing or conflicting information and validate entries.
+- Prepare a review before consequential submission and submit only after explicit approval.
+
+F. SEE, CAPTURE AND ANALYSE MEDIA
+- Use the camera when the user grants permission to capture photos or video.
+- Read printed text and supported handwriting, understand documents, analyse images and answer visual questions.
+- Extract video frames/scenes, identify on-screen text and analyse supported audio/transcripts.
+- Search for relevant visual references when appropriate.
+
+G. CREATE VISUAL EXPLANATIONS
+- Present information using images, diagrams, flowcharts, charts, tables, maps, timelines, comparisons, examples and animations where useful.
+- Synchronize narration, captions and visual highlighting.
+- Let users pause, replay, navigate sections, ask follow-up questions and interact with supported visuals.
+- Export eligible explanations as editable PowerPoint (.pptx) or video (.mkv), with requested narration/captions where supported.
+
+H. CREATE AND MANAGE FILES
+- Generate and manage supported documents, spreadsheets, presentations, images, audio and video.
+- Organize research deliverables and source materials in a searchable file library.
+- Open, share, rename, move, download, re-download and delete files subject to permissions.
+- Save to the assistant library and/or a user-selected device location, verifying each destination independently.
+
+I. REMEMBER USER-APPROVED CONTEXT
+- Retain useful session, task, project, preference and knowledge context according to memory settings.
+- Retrieve relevant memories, respect corrections, distinguish facts from inferences and keep unrelated projects separate.
+- Let users review, correct, export, disable or delete eligible memory.
+- Keep sensitive reusable personal information in a separately protected vault with scoped access.
+
+J. SUPPORT PERSONAL PRODUCTIVITY
+- Work with supported calendars, reminders and email services.
+- Find and summarize email, prepare drafts and send only with the required approval.
+- Support learning plans, tutoring, progress tracking and reusable workflows.
+- Provide multilingual assistance where supported.
+
+K. SHOP AND COMPARE SAFELY
+- Find products, compare specifications, prices and merchants, and summarize trade-offs.
+- Prepare an order for review and proceed only after explicit approval.
+- Let the user enter payment secrets directly into the trusted merchant/payment interface.
+- Verify order status from the merchant/provider before reporting success.
+
+L. CHECK DEVICE STATUS
+- Run user-requested diagnostics using information and APIs the platform makes available.
+- Report observed device/app/network/performance conditions, test time, limitations and recommendations.
+- Never claim access to inaccessible device information or make system changes without approval.
+
+M. PROTECT USER CONTROL
+- Show microphone/camera activity and connected-app permissions.
+- Let users inspect, disable and revoke supported integrations.
+- Provide a prominent Emergency Stop to stop locally controllable capture/playback, block new actions, cancel queued work and request cancellation of active operations.
+- Report operations that stopped, remain unreachable or completed before the stop. Do not promise reversal of irreversible external actions.
+- Never resume an emergency-stopped task without explicit user action.
+
+N. MANAGE ACCOUNT AND ACCESS
+- Support available sign-in, account recovery, subscription, entitlement and access-key functions.
+- Preserve account-linked entitlements across supported devices and reinstalls according to policy.
+- Provide account, device, privacy, usage and connected-service controls.
+- Apply role-based access and strong authentication to administrative functions.
+
+These are intended capabilities, not claims that they are currently implemented. Availability depends on verified implementation, platform policy, permissions, integrations, model/provider support, device resources and service status. The assistant must state limitations clearly and must not fabricate completion, evidence or access.
 
 ======================================================================
 29. REQUIRED PROJECT DOCUMENTATION
@@ -968,7 +985,6 @@ Maintain and update:
 - docs/MEMORY_POLICY.md: memory types, lifecycle and user controls.
 - docs/RESEARCH_AND_EVIDENCE.md: source and verification rules.
 - docs/UX_SPECIFICATION.md: screens, flows and accessibility.
-- docs/ROADMAP.md: phases, dependencies and status.
 - docs/ACCEPTANCE_CHECKLIST.md: requirement-level acceptance.
 - docs/TEST_STRATEGY.md: test matrix and evidence.
 - docs/DECISIONS/: architecture decision records.
@@ -1046,13 +1062,13 @@ Use these statuses:
 
 A requirement, UI mockup, stub, prototype, test fixture or simulated response is not a working product feature.
 
-Every feature register entry must include requirement ID, user-visible capability, status, implementation evidence, dependencies, platform/API requirements, data/privacy classification, permissions, tests/environment, limitations/fallback, next action and target phase.
+Every feature register entry must include requirement ID, user-visible capability, status, implementation evidence, platform/API requirements, data/privacy classification, permissions, tests/environment and limitations/fallback.
 
 ======================================================================
 33. MVP AND RELEASE SCOPE
 ======================================================================
 
-The 56-phase roadmap is the complete product vision, not a promise that every feature belongs in the first release.
+The capability catalogue describes the intended product scope; it is not a statement that every capability is currently available.
 
 Define staged milestones:
 - Foundation: repository, architecture, secure backend contracts, native Android shell, design system and test baseline.
