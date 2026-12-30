@@ -1466,3 +1466,75 @@ END OF REQUIREMENT-BASED FORMS, JOB DISCOVERY AND CLAIM VERIFICATION
 - Test cancellation/Emergency Stop during a scan or cleanup operation and ensure no new actions begin afterward.
 
 END OF USER-DIRECTED DEVICE CONTROL AND MAINTENANCE REQUIREMENTS
+
+
+
+======================================================================
+42. EXPANDED PERSONAL ASSISTANT AND INTELLIGENCE CAPABILITIES
+======================================================================
+
+42.1 Personal life management and context
+- Personal Life Manager: organize user-authorized tasks, schedules, appointments, reminders, deadlines and goals; identify conflicts and suggest schedule adjustments. Do not create, change or cancel external commitments without the user's authorization.
+- Context-Aware Assistance: use relevant current task, conversation and user-approved project context to anticipate useful next steps. Explain assumptions and avoid exposing unrelated or sensitive context.
+- Personal Automation Builder: let users describe recurring tasks in natural language, create editable reusable workflows, configure triggers and schedules, inspect every action and set permission/approval boundaries. No workflow may silently expand its own permissions.
+- Personal Knowledge Centre: organize authorized documents, notes, research, saved links and project information into searchable collections with provenance, access controls, export and deletion options.
+
+42.2 Android screen, notification, accessibility and device intelligence
+- Screen Understanding: with explicit, revocable permission and platform-compliant mechanisms, interpret visible screen content, explain controls, read supported text, identify visible errors and assist with supported app workflows. Do not bypass app protections or capture secure screens that Android prevents.
+- Smart Notification Manager: optionally access and classify notifications, summarize important alerts and prepare suggested replies. Let users choose app/category scopes, preview what is processed, control retention and revoke access. Do not send replies or perform notification actions without authorization.
+- Advanced Device Health Centre: inspect only available device signals such as supported battery, storage, connectivity, app crash and performance indicators. Show measurement time, source, coverage and uncertainty; do not claim access to unavailable telemetry or promise performance gains.
+- Accessibility Assistance: offer supported voice navigation, text-to-speech, speech-to-text, screen reading, magnification guidance and accessible interaction. AccessibilityService use must be narrowly scoped, transparent, explicitly enabled by the user and compliant with Android/Google Play policy. Never use it as covert surveillance or unrestricted control.
+
+42.3 Advanced AI intelligence and creation
+- Multi-Agent Intelligence: coordinate specialized agents for research, coding, documents, security, education, planning and other supported tasks through a central orchestrator. Enforce least privilege, task-scoped permissions, isolated agent contexts, shared task identifiers, audit trails, time/resource limits and human approval gates.
+- Deep Research Mode: decompose complex questions, search relevant sources, compare primary and independent evidence, identify gaps and contradictions, preserve citations and generate reports or visual outputs with uncertainty clearly stated.
+- AI Development Assistant: help create and inspect websites, applications, scripts, databases and other software; explain proposed changes, edit only authorized workspaces, run available tests and report actual results. Require explicit approval for destructive changes, publishing, deployment, credential use or external service changes.
+- Knowledge Graph and Reasoning: connect related concepts and user-authorized information across projects and documents. Show evidence and provenance for relationships, distinguish facts from inference and allow users to correct or remove stored connections.
+
+42.4 Professional documents, learning and translation
+- Universal Document Assistant: read, create, edit, compare, organize and convert supported document formats while preserving originals and checking output integrity.
+- Spreadsheet Intelligence: inspect supported spreadsheets, explain formulas, create or repair formulas, analyze datasets, validate totals and units, and generate charts. Clearly distinguish source values from calculated results.
+- Learning Tutor: explain topics at a selected level, answer questions, generate practice exercises, evaluate responses and track user-authorized learning progress. Do not present generated assessment as an official qualification.
+- Exam Preparation: help interpret a supplied/current syllabus, create revision plans, mock tests and progress reports, and identify syllabus coverage and source dates.
+- Translation Assistant: translate supported text, documents, images and conversations; preserve structure/layout where possible and flag uncertain names, technical terms, legal wording and OCR errors. Do not imply certified translation.
+
+42.5 Real-world services and communication
+- Smart Shopping Agent: discover and compare products, specifications, prices, seller credibility, warranties and delivery terms. Prepare a cart/order where supported; require explicit approval before checkout or purchase. Users enter payment credentials directly in trusted payment interfaces.
+- Travel and Booking Assistant: research destinations, transport, accommodation and itinerary options; compare restrictions and cancellation terms; prepare supported reservations. Require approval before booking, payment or cancellation and verify actual provider confirmation.
+- Communication Manager: organize authorized email and supported messaging workflows, summarize conversations, draft replies and prepare messages. Sending, forwarding, deleting or sharing requires user authorization according to configured policy.
+- Real-Time Local Assistant: find nearby services and places, compare relevant details, plan routes and assist with supported appointments or reservations. Use current sources for time-sensitive details and distinguish availability checked from confirmed booking.
+
+42.6 Security, privacy and recovery
+- AI Security Guardian: assess suspicious links, phishing indicators, unsafe downloads and supported app-risk signals using trusted evidence. Explain indicators and confidence; do not claim definitive malware detection from a URL or limited inspection alone.
+- Permission Control Centre: show connected apps, granted scopes, permission purpose, last use where available and revocation controls. Never silently grant or broaden access.
+- Sensitive Information Protection: identify likely personal, financial or confidential information before sharing or uploading; offer masking/minimization and require confirmation for external disclosure.
+- Action Approval Centre: centralize pending approvals for payments, purchases, deletion, form declarations/submissions, account changes, external sharing and other consequential actions. Show target, data, consequences and reversibility; approval must be explicit and scoped to the action.
+- Activity and Audit History: provide user-readable records of accessed services, permissions, files, changes, submissions, approvals, errors and timestamps where technically available. Protect logs against unauthorized alteration and provide retention/export/deletion controls consistent with security and legal requirements.
+- Emergency Privacy Mode: provide a prominent user action that stops assistant-controlled capture and active automation where technically controllable, blocks new actions, cancels queued work and reports anything that could not be stopped. It must not claim to revoke Android permissions automatically or undo completed actions.
+- Backup and Recovery: back up only user-authorized data, settings, memories and workflows; encrypt backups, explain coverage and retention, support user-controlled restore and verify integrity. Never promise recovery of data that was not backed up.
+- Offline Privacy Mode: provide selected local functions using on-device models and local storage where supported. Clearly show which features are unavailable offline and whether any network request is required; do not silently switch to cloud processing.
+
+42.7 Visual workspace and interaction experiences
+- Visual AI Workspace: present task results in an interactive workspace with supported documents, research, diagrams, charts, tables, timelines, maps and media. Keep source links, editable outputs, task status and user controls accessible.
+- Dual AI Personalities: provide male and female voice/personality modes with equivalent capabilities and access rules, separate user-visible memory/context where configured, and shared knowledge only according to explicit memory policy. Personality must not change safety, authorization or tool permissions.
+- Live Camera Intelligence: with explicit camera permission and visible capture status, interpret supported live camera frames, objects, signs and surroundings. Provide pause/stop controls, minimize capture and retention, and never imply continuous camera access when disabled.
+- Before-Action Simulation: before complex or consequential tasks, preview the intended steps, applications/services, data accessed or shared, likely effects, risks, costs and reversible/irreversible actions. Simulation is an estimate, not a guarantee; actual execution still follows approval rules.
+- Continuous Task Monitoring: monitor explicitly authorized long-running tasks, report progress and failures, request intervention when required and respect user-defined stop times, quiet hours and cancellation. No autonomous expansion of task scope or permissions.
+
+42.8 Central command and cross-capability orchestration
+- Provide one central command interface for voice and text requests that can coordinate supported capabilities across research, documents, forms, device controls, apps, browser, communication, shopping, travel and file workflows.
+- For each task, identify the requested outcome, required tools, data sources, permission scopes, dependencies, external side effects and approval points before execution.
+- Maintain a task record with checkpoints, source provenance, action history, verification evidence, errors and final outcome.
+- Verify results using the destination system or observable output wherever possible. Distinguish prepared, saved, sent, submitted, paid, booked, accepted and completed states; never infer success from a button click.
+- Allow pause, resume, cancel, manual takeover and Emergency Stop. Do not promise rollback of irreversible external actions.
+- Use least privilege, data minimization, explicit consent and scoped approvals across every agent and integration. A central orchestrator does not grant agents broader authority than the user approved.
+
+42.9 Global requirements and acceptance principles
+- Every feature must be capability-gated by device model, Android version, API availability, permissions, provider support, connectivity, account entitlement and applicable policy.
+- Clearly distinguish proposed, available, unavailable, partially supported and verified capabilities. Never represent a documented requirement as implemented.
+- Provide transparent permission explanations, user controls, privacy notices, retention settings and auditability for sensitive access.
+- Consequential actions require clear, action-specific approval; authentication secrets remain in trusted system/provider interfaces and must not be requested in assistant chat.
+- Validate outputs and external outcomes wherever possible; report partial success, uncertainty, inaccessible data and failed actions honestly.
+- Emergency Stop, privacy controls and action approvals must remain available independently of conversational convenience and must not be bypassed by an autonomous agent or workflow.
+
+END OF EXPANDED PERSONAL ASSISTANT AND INTELLIGENCE CAPABILITIES
