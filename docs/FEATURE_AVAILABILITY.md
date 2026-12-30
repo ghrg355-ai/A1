@@ -1,0 +1,126 @@
+HEY ASSISTANT — FEATURE AVAILABILITY REGISTER
+Repository: ghrg355-ai/A1
+Audit date: 2026-12-30
+
+CURRENT STATUS
+No Android application or backend implementation has been verified in A1. All capabilities below are NOT_STARTED. They are requirements, not currently available features.
+
+STATUS LEGEND
+NOT_STARTED — no implementation found
+IN_PROGRESS — implementation underway
+IMPLEMENTED_UNVERIFIED — code exists, acceptance evidence missing
+TESTED — specified tests passed in stated environment
+DEVICE_VERIFIED — tested on identified physical devices
+ACCEPTED — phase acceptance criteria reviewed and passed
+BLOCKED — documented blocker
+DEFERRED — intentionally postponed
+
+A. ANDROID FOUNDATION
+[NOT_STARTED] Native Kotlin Android application.
+[NOT_STARTED] Jetpack Compose UI, navigation and design system.
+[NOT_STARTED] Themes, accessibility, responsive layouts and settings.
+[NOT_STARTED] Gradle wrapper, build variants, signing and release setup.
+
+B. VOICE AND INTERACTION
+[NOT_STARTED] Live voice session and realtime transport.
+[NOT_STARTED] Speech recognition, TTS, VAD and turn detection.
+[NOT_STARTED] Interrupt/barge-in, pause/resume and reconnect.
+[NOT_STARTED] Voice/language selection, Voice Off and transcript controls.
+[NOT_STARTED] Main Assistant text interface and session history.
+[NOT_STARTED] Floating orb, overlay permission flow and Focus Mode.
+[NOT_STARTED] Session continuity between app, overlay and workspace.
+
+C. AI INTELLIGENCE
+[NOT_STARTED] AI provider/model integration, routing and fallback.
+[NOT_STARTED] Main Assistant coordinator.
+[NOT_STARTED] Agent registry, specialist agents and orchestration.
+[NOT_STARTED] Tool gateway and scoped permissions.
+[NOT_STARTED] Decision engine and task planner.
+[NOT_STARTED] Approval gateway, cancellation, retry and recovery.
+
+D. MEMORY AND PERSONAL VAULT
+[NOT_STARTED] Short-term/session and working memory.
+[NOT_STARTED] Long-term, episodic and semantic memory.
+[NOT_STARTED] Procedural, project and task memory.
+[NOT_STARTED] Retrieval, freshness and conflict resolution.
+[NOT_STARTED] Review, correction, export, disable and deletion.
+[NOT_STARTED] Encrypted personal information vault and scoped access grants.
+
+E. RESEARCH
+[NOT_STARTED] Research planning and query decomposition.
+[NOT_STARTED] Web, academic, GitHub and document source adapters.
+[NOT_STARTED] Source provenance and retrieval dates.
+[NOT_STARTED] Claim/evidence extraction and cross-source verification.
+[NOT_STARTED] Contradiction detection, citation validation and research history.
+
+F. BROWSER AND FORMS
+[NOT_STARTED] Isolated browser sessions and tab management.
+[NOT_STARTED] Navigation, click, scroll, extraction and screenshots.
+[NOT_STARTED] Form field detection and semantic mapping.
+[NOT_STARTED] User-approved profile/document autofill.
+[NOT_STARTED] Dropdown, checkbox, radio and upload handling.
+[NOT_STARTED] Validation, missing-data and ambiguity handling.
+[NOT_STARTED] Submission preview, explicit approval and confirmation history.
+[NOT_STARTED] OAuth integrations and revocation UI.
+
+G. CAMERA, IMAGE AND VIDEO
+[NOT_STARTED] CameraX capture/recording and permission lifecycle.
+[NOT_STARTED] OCR, handwriting where supported and document layout extraction.
+[NOT_STARTED] Image understanding and visual question answering.
+[NOT_STARTED] Video frame/scene extraction and timeline.
+[NOT_STARTED] Video OCR, transcription and supported audio analysis.
+[NOT_STARTED] Camera-to-research workflow.
+
+H. VISUAL TEACHING
+[NOT_STARTED] Diagram and flowchart renderer.
+[NOT_STARTED] Chart, table, map and timeline rendering.
+[NOT_STARTED] Evidence-linked visual content.
+[NOT_STARTED] Synchronized narration, captions and segment timestamps.
+[NOT_STARTED] Video-like scene presentation and interactive workspace.
+
+I. DOCUMENTS AND FILES
+[NOT_STARTED] PDF, DOCX, PPTX, XLSX and CSV generation/validation.
+[NOT_STARTED] Image, audio and video generation pipelines.
+[NOT_STARTED] Object storage and file metadata.
+[NOT_STARTED] File library search, versioning, sharing and deletion.
+[NOT_STARTED] Android SAF/MediaStore device saving and verification.
+[NOT_STARTED] Floating research file panel.
+
+J. PERSONAL PRODUCTIVITY
+[NOT_STARTED] Calendar integration, scheduling and reminders.
+[NOT_STARTED] Email search, summarize, draft and approved sending.
+[NOT_STARTED] AI tutor and learning progress.
+[NOT_STARTED] Reusable workflow builder.
+[NOT_STARTED] Multilingual translation and voice workflows.
+[NOT_STARTED] Proactive monitoring and notifications (decision pending).
+
+K. SHOPPING AND DIAGNOSTICS
+[NOT_STARTED] Product discovery and comparison.
+[NOT_STARTED] Approved checkout and order verification.
+[NOT_STARTED] Device capability profile and permitted diagnostics.
+
+L. PLATFORM AND OPERATIONS
+[NOT_STARTED] Backend services, API contracts and database migrations.
+[NOT_STARTED] Authentication, recovery and device sessions.
+[NOT_STARTED] Subscription, entitlement and access-key services.
+[NOT_STARTED] Admin panel and role-based access control.
+[NOT_STARTED] Audit, metrics, logs and alerts.
+[NOT_STARTED] Backups, retention and disaster recovery.
+[NOT_STARTED] CI, automated tests, dependency/licence/security scanning.
+[NOT_STARTED] Physical-device, performance, accessibility and release testing.
+
+OPEN DECISIONS
+- AI providers/models and data-processing region.
+- Local/on-device AI versus server or hybrid execution.
+- Offline feature scope.
+- Supported languages and voice modes.
+- Proactive monitoring and notification policy.
+- Subscription plans, quotas and billing.
+- Hosting, storage region and retention.
+- Initial integrations and OAuth scopes.
+- Minimum Android version and device support matrix.
+- Admin roles and recovery ownership.
+- iOS release commitment versus future compatibility.
+
+NEXT ACTION
+Define MVP and architecture decisions, then implement a secure Android foundation and one complete, tested vertical slice before expanding the feature set.
