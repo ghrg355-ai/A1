@@ -270,3 +270,21 @@ S. MULTI-CHAT, MESSAGING AND MEDIA APPLICATION MANAGEMENT
 [NOT_STARTED] Cross-chat and media workflows with provenance, scoped permissions, step verification and Emergency Stop.
 [NOT_STARTED] Compatibility matrix and safeguards for account separation, encryption, disappearing media, DRM, copyright and unsupported app access.
 [NOT_STARTED] No bypass of app locks, authentication, encryption, DRM, restricted downloads or protected private app data.
+
+
+
+T. USER-REQUIREMENT-DRIVEN IMAGE GENERATION AND VISUAL CREATION
+[NOT_STARTED] Generate original images from natural-language user requirements and intended purpose.
+[NOT_STARTED] Interpret subject, audience, style, composition, mood, palette, aspect ratio, dimensions and output constraints.
+[NOT_STARTED] Convert detailed prompts into reviewable image briefs and ask clarification only for essential ambiguity.
+[NOT_STARTED] Generate requested variations for illustrations, mockups, posters, banners, thumbnails, social graphics, educational visuals and presentation artwork.
+[NOT_STARTED] Reference-guided image generation using user-authorized images and instructions.
+[NOT_STARTED] Supported image editing including background changes/removal, object edits, restoration, enhancement, expansion, crop, resize and style transformation.
+[NOT_STARTED] Preserve originals and create separate edited outputs unless the user explicitly chooses otherwise.
+[NOT_STARTED] Handle exact text, language, branding and layout requirements with review and correction where image rendering is imperfect.
+[NOT_STARTED] Distinguish generated images, reference images and edited outputs; do not present synthetic images as documentary evidence.
+[NOT_STARTED] Allow review, targeted revisions, variations, regeneration and version retention.
+[NOT_STARTED] Export, save, organize, download, share and delete generated images with verified outcomes and appropriate permissions.
+[NOT_STARTED] Disclose cloud processing and obtain authorization before sending user reference images to external generation services.
+[NOT_STARTED] Validate requested subject, style, composition, dimensions, text-sensitive elements and output integrity; report limitations honestly.
+[NOT_STARTED] Apply safety, copyright, trademark, publicity/personality-rights and anti-deception requirements.
