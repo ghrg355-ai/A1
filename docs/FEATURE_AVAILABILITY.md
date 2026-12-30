@@ -124,3 +124,16 @@ OPEN DECISIONS
 
 NEXT ACTION
 Define MVP and architecture decisions, then implement a secure Android foundation and one complete, tested vertical slice before expanding the feature set.
+
+
+M. RECOVERED REQUIREMENTS FROM EARLIER CONVERSATIONS
+[NOT_STARTED] Voice OFF preserves typing, camera, gallery, PDF/document input, research, visuals and file generation.
+[NOT_STARTED] Long-running task controls: Pause, Resume, Stop/Cancel and Take Over, with distinct semantics.
+[NOT_STARTED] Browser/task preview and explicit user handoff/return-control workflow.
+[NOT_STARTED] Supported-app automation policy that does not depend on AccessibilityService as a universal controller.
+[NOT_STARTED] Secure checkout handoff: explicit final order approval; user enters PIN/CVV/OTP directly in trusted payment UI; assistant never collects or stores these secrets.
+[NOT_STARTED] Combined multimodal task inputs (voice/text plus camera, gallery, video, PDF and supported files).
+[NOT_STARTED] Focus Mode continuity with originating app, task ID, browser/task state and visual/narration position.
+[NOT_STARTED] Background execution policy separating backend jobs from Android device-bound work, with required notifications and checkpoint recovery.
+[NOT_STARTED] Account-linked entitlement restoration, multi-device policy, access-key revocation/expiry and reinstall continuity.
+[NOT_STARTED] Independently verified save status for Hey Assistant library and Android device destination.
