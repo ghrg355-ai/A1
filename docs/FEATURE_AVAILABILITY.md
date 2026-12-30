@@ -153,3 +153,20 @@ N. MULTI-APPLICATION ACCESS, EMERGENCY STOP AND VISUAL EXPORT
 [NOT_STARTED] Visual explanation export to MKV video with requested narration/caption tracks.
 [NOT_STARTED] Export pipeline, format/stream validation, progress, cancellation and file-library metadata.
 [NOT_STARTED] PPTX/MKV export tests including interruption, low storage, corrupted output and playback validation.
+
+
+
+O. REQUIREMENT-BASED FORMS, JOB DISCOVERY AND CREDIBILITY CHECKS
+[NOT_STARTED] Identify the correct form/application from the user's natural-language requirement.
+[NOT_STARTED] Find official form destinations and distinguish official portals from third-party intermediaries and lookalike sites.
+[NOT_STARTED] Fill supported forms in browsers and supported Android applications using user-authorized profile/document information.
+[NOT_STARTED] Map form fields, handle supported controls/uploads, validate entries and flag missing or ambiguous information without inventing data.
+[NOT_STARTED] Review screen and explicit approval before consequential form submission; verify actual portal confirmation.
+[NOT_STARTED] Search current job vacancies and recruitment notices against user-stated role, location, qualification and other criteria.
+[NOT_STARTED] Prioritize official employer/recruitment sources and show eligibility, deadlines, pay details where published, and official application links.
+[NOT_STARTED] Distinguish active, expired, upcoming, withdrawn and unconfirmed job notices.
+[NOT_STARTED] Identify recruitment scam warning signs and explain evidence without unsupported accusations.
+[NOT_STARTED] User-configured job alerts with explicit opt-in and controls for categories, locations, frequency and quiet hours.
+[NOT_STARTED] Research internet claims and assess them as well-supported, likely true, partly true, misleading, unverified, disputed, contradicted or outdated.
+[NOT_STARTED] Cross-check primary and independent sources, dates, context and contradictory evidence; provide citations and explain uncertainty.
+[NOT_STARTED] Adapt research output to the user's requested format, audience and depth.
