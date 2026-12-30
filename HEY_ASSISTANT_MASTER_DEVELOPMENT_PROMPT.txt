@@ -1,10 +1,11 @@
 HEY ASSISTANT
 MASTER PRODUCT REQUIREMENTS & DEVELOPMENT PROMPT
-Version: 1.0
+Version: 1.1 (corrected after repository audit)
 Repository: ghrg355-ai/A1
 Primary platform: Android
 Product category: Voice-first, multimodal personal AI assistant
 Document purpose: Authoritative project brief for product analysis, architecture, implementation, testing and release.
+Current baseline: documentation-only repository; no Android app or backend implementation has been verified. All capabilities below are target requirements until implementation evidence is recorded.
 
 ======================================================================
 1. ROLE AND MISSION
@@ -33,7 +34,7 @@ Never claim an action, test, file, purchase, submission, integration or device c
 - Preserve existing working functionality, history, compatibility and licensing.
 - Do not overwrite, delete, force-push or restructure existing work without a verified reason and safe plan.
 - Use small, meaningful commits with clear messages.
-- Keep the source private where repository visibility and owner settings permit. Do not change repository visibility without explicit owner approval.
+- Repository visibility was observed as PUBLIC during the 2026-12-30 audit. Do not describe it as private. The owner may change it to private in GitHub settings if desired; do not change visibility without explicit owner approval. Never commit secrets or private user data.
 - Do not publish a deployment, package, release or public demo without explicit approval.
 - Do not commit secrets, API keys, tokens, passwords, certificates, private user data or production credentials.
 - Maintain a project requirements document, architecture records, phase checklist, test evidence and known-limitations register.
@@ -1028,7 +1029,95 @@ For each feature, distinguish:
 Do not use vague claims such as "fully completed", "production-ready" or "all tests passed" without supporting evidence.
 
 ======================================================================
-32. FINAL PRODUCT ACCEPTANCE VISION
+32. IMPLEMENTATION STATUS AND FEATURE AVAILABILITY
+======================================================================
+
+The repository audit found only this master prompt and a minimal README. No user-facing Hey Assistant feature is verified as implemented. Treat every capability in this document as PLANNED until source code, tests and execution evidence establish otherwise.
+
+Use these statuses:
+- NOT_STARTED: no implementation exists.
+- IN_PROGRESS: implementation has begun but acceptance criteria are incomplete.
+- IMPLEMENTED_UNVERIFIED: code exists but required tests/evidence are missing.
+- TESTED: specified tests passed in the stated environment.
+- DEVICE_VERIFIED: tested on identified physical device(s) and Android versions.
+- ACCEPTED: all phase acceptance criteria and evidence are reviewed.
+- BLOCKED: work cannot proceed due to a documented dependency or limitation.
+- DEFERRED: intentionally moved to a later milestone.
+
+A requirement, UI mockup, stub, prototype, test fixture or simulated response is not a working product feature.
+
+Every feature register entry must include requirement ID, user-visible capability, status, implementation evidence, dependencies, platform/API requirements, data/privacy classification, permissions, tests/environment, limitations/fallback, next action and target phase.
+
+======================================================================
+33. MVP AND RELEASE SCOPE
+======================================================================
+
+The 56-phase roadmap is the complete product vision, not a promise that every feature belongs in the first release.
+
+Define staged milestones:
+- Foundation: repository, architecture, secure backend contracts, native Android shell, design system and test baseline.
+- MVP: reliable text/voice interaction, Main Assistant, basic task lifecycle, permission gateway and a small number of verified tools.
+- Research: planning, source collection, evidence records, citations and report output.
+- Productivity: memory, browser workflows, form assistance, file library and approved integrations.
+- Multimodal: camera, OCR, video, visual explanation and synchronized narration.
+- Advanced: multi-agent workflows, personal vault, calendar/email, tutor and workflow builder.
+- Release: security, accessibility, performance, supported-device matrix, operations and support readiness.
+
+For every milestone, define in-scope/out-of-scope features, acceptance criteria, supported Android versions/devices, backend dependencies, operational costs and rollback plan. Do not build every agent and integration before a stable end-to-end MVP exists.
+
+======================================================================
+34. OPEN PRODUCT DECISIONS
+======================================================================
+
+Do not invent decisions for these unresolved matters. Maintain an open-decision register:
+- AI model/provider selection, routing, fallback and data-processing regions.
+- Local/on-device inference versus server or hybrid execution.
+- Supported languages and voice choices/personality modes.
+- Offline capabilities.
+- Proactive monitoring defaults, monitored projects, notification categories and quiet hours.
+- Subscription plans, quotas, billing and refunds.
+- Backend hosting, deployment region, storage, backup and disaster recovery.
+- Third-party integrations and OAuth scopes.
+- Browser automation provider and supported website compatibility.
+- Data retention and deletion propagation across backups and derived indexes.
+- Minimum Android version and physical-device test matrix.
+- Admin roles and privileged-account recovery.
+- Whether iOS is a committed release target or only a future compatibility goal.
+
+The assistant must explain when a capability is unavailable because of provider, platform, device, permission, subscription, network or policy restrictions.
+
+======================================================================
+35. RUNTIME CAPABILITY DISCOVERY AND FALLBACKS
+======================================================================
+
+At runtime, evaluate Android API level, manufacturer restrictions, permissions, device resources, network/backend availability, model/provider status and quota, subscription entitlement, integration connection/scopes and feature flags.
+
+Show clear capability states: Available, Requires permission, Requires connection, Requires subscription, Temporarily unavailable, Unsupported on this device, or Planned.
+
+Safe fallbacks:
+- Overlay denied: keep the in-app assistant available.
+- Camera unavailable: allow user-selected image input.
+- Voice service unavailable: offer text interaction.
+- Local inference unsupported: use an authorized server provider if configured, otherwise explain.
+- Browser automation cannot safely interact: explain and allow manual continuation.
+- File output cannot be validated: do not label it final.
+
+Never imply universal support because an interface exists.
+
+======================================================================
+36. CORRECTED REPOSITORY AUDIT BASELINE
+======================================================================
+
+At the 2026-12-30 audit, the observed default branch is main and repository visibility is public. The root contains:
+- HEY_ASSISTANT_MASTER_DEVELOPMENT_PROMPT.txt
+- README.md
+
+No Android source tree, Gradle build/wrapper, backend source, database migrations, CI workflow, test suite, dependency manifests or release artefacts were found in the inspected root listing. The master-prompt commit is unsigned; this alone is not evidence of malicious activity, but a commit-signing policy should be decided.
+
+This is a limited repository-content audit, not a security certification. Recheck nested directories, branches, tags, releases, Actions, dependencies and settings whenever code is introduced. Record exact evidence and audit date.
+
+======================================================================
+37. FINAL PRODUCT ACCEPTANCE VISION
 ======================================================================
 
 Hey Assistant is ready for a release milestone only when the relevant scope demonstrates that:
