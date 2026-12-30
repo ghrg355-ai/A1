@@ -1606,3 +1606,47 @@ END OF EXPANDED PERSONAL ASSISTANT AND INTELLIGENCE CAPABILITIES
 - Clearly label features as available, partially supported or unavailable per connected app. Never claim that every messaging or media application can be fully controlled.
 
 END OF MULTI-CHAT, MESSAGING AND MEDIA APPLICATION MANAGEMENT
+
+
+
+======================================================================
+44. USER-REQUIREMENT-DRIVEN IMAGE GENERATION AND VISUAL CREATION
+======================================================================
+
+44.1 Requirement understanding and image generation
+- Generate original images according to the user's natural-language requirements, intended purpose, subject, audience, visual style, composition, mood, colour palette, aspect ratio, dimensions and requested output format.
+- Understand both short prompts and detailed creative briefs. Infer reasonable visual defaults when non-essential details are missing; ask a concise clarification only when an essential requirement is ambiguous.
+- Convert the user's request into an internal image brief covering subject, scene, viewpoint, layout, lighting, style, key details, exclusions and output constraints. Let the user review or refine this brief when useful.
+- Support use cases such as illustrations, concept art, product mockups, posters, banners, thumbnails, social media graphics, educational visuals, diagrams-as-images, story scenes, backgrounds and presentation artwork.
+- Generate one or multiple visual variations when requested, while preserving the required subject and distinguishing the variations meaningfully.
+- Follow explicit aspect ratio, orientation, resolution and composition requirements when supported. Clearly disclose any generation or output limitations.
+
+44.2 Reference-guided generation and image editing
+- Where supported, use user-provided reference images to guide subject appearance, composition, colour, visual identity or style while respecting the user's instructions and applicable rights.
+- Support requested image edits such as background changes/removal, object addition or removal, colour changes, restoration, enhancement, expansion, cropping, resizing and style transformation where technically available.
+- Preserve important subject identity and required details during edits to the extent supported. Do not claim exact identity, pixel-level or text fidelity when the generation method cannot guarantee it.
+- Keep the original uploaded image unchanged and create a separate edited output unless the user explicitly chooses otherwise.
+- Do not infer sensitive personal attributes from a reference image or generate deceptive identity/endorsement content.
+
+44.3 Text, branding and layout requirements
+- Accept exact user-supplied text, names, labels, slogans and language requirements for visual designs.
+- For designs where exact typography or spelling is essential, verify rendered text and offer correction or a separate editable-text workflow if image generation cannot reliably render it.
+- Preserve user-supplied brand assets, logos and design guidelines when authorized. Do not invent official affiliations, certifications, seals or endorsements.
+- Distinguish a flat generated image from an editable design file. When the user needs editable layers or precise typography, use a supported design/document workflow rather than promising that a flattened image is editable.
+
+44.4 User control, review and output management
+- Show generated results for review and allow the user to request targeted revisions, variations or regeneration without losing the original version.
+- Provide supported export options and clearly identify file type, dimensions and other available metadata.
+- Allow the user to save to the assistant library or a user-selected device location, organize, rename, download, share or delete generated images using the relevant file permissions.
+- Before external sharing or publishing, show the destination and obtain the required user approval.
+- Clearly distinguish AI-generated images, user-provided references and edited outputs where provenance matters. Do not represent generated imagery as documentary evidence or a genuine photograph of an event that did not occur.
+- Respect safety rules, copyright, trademarks, publicity/personality rights and restrictions on deceptive or harmful imagery. Do not promise generation of disallowed content.
+- Minimize use and retention of reference images; obtain authorization before sending user images to an external generation service and disclose when cloud processing is required.
+
+44.5 Image generation quality and verification
+- Check that the output broadly matches the requested subject, style, composition, aspect ratio and explicit constraints. Report limitations and visible defects rather than claiming perfect compliance.
+- Where exact text, logos, product details, diagrams or data accuracy are important, run a suitable review step and flag elements that require manual verification.
+- Test prompt interpretation, multilingual requirements, reference-image handling, edit preservation, output dimensions, export integrity, revision workflows, privacy controls and failure handling.
+- Never claim an image was saved, downloaded, shared or generated successfully unless the corresponding operation actually completed and was verified.
+
+END OF USER-REQUIREMENT-DRIVEN IMAGE GENERATION AND VISUAL CREATION
