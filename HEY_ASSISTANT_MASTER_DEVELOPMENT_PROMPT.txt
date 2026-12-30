@@ -1538,3 +1538,71 @@ END OF USER-DIRECTED DEVICE CONTROL AND MAINTENANCE REQUIREMENTS
 - Emergency Stop, privacy controls and action approvals must remain available independently of conversational convenience and must not be bypassed by an autonomous agent or workflow.
 
 END OF EXPANDED PERSONAL ASSISTANT AND INTELLIGENCE CAPABILITIES
+
+
+
+======================================================================
+43. MULTI-CHAT, MESSAGING AND MEDIA APPLICATION MANAGEMENT
+======================================================================
+
+43.1 Unified multi-chat and messaging manager
+- Provide one user-controlled workspace to manage conversations across multiple supported messaging, chat, collaboration and communication applications.
+- Maintain a clear list of connected applications and their available capabilities, permission scopes, account identity, connection state and last synchronization time.
+- Let the user view and switch between supported chat accounts and conversations from one interface where official APIs, approved integrations or platform-permitted access allow it.
+- Support conversation discovery, search, filtering, pinning, archiving, muting, marking unread/read and organizing chats into user-defined groups or folders where the source application permits these actions.
+- Provide a unified inbox or conversation overview with application identity clearly visible. Never merge messages in a way that obscures which application, account or person a message came from.
+- Support authorized message reading, summaries, translation, transcription of supported voice messages, attachment previews and conversation-specific search. Respect application permissions, end-to-end encryption and platform privacy boundaries.
+- Allow the user to draft, edit, translate and prepare replies in the assistant workspace, then send through the originating application or its official supported integration. Show the destination account and recipient before sending; require confirmation according to user policy, especially for group messages, bulk sends and sensitive content.
+- Support message scheduling, reminders and follow-up tracking only where the connected service and platform permit it. Show scheduled/pending/sent/failed states accurately.
+- Detect possible duplicate conversations, spam indicators, suspicious links and phishing patterns where evidence is available. Label uncertain findings as indicators, not confirmed facts.
+- Offer conversation summaries, action-item extraction, dates, commitments and follow-up reminders. Clearly distinguish what participants actually said from assistant-generated interpretation.
+- Allow user-defined chat categories such as personal, family, work, education, customers and projects. Do not infer sensitive categories unnecessarily.
+- Provide per-application and per-account controls for connection, permissions, notification access, synchronization, local cache, retention, export and disconnection.
+- Never bypass app login, device authentication, app locks, end-to-end encryption, disappearing-message controls or other application security. Do not scrape private app databases or use unsupported accessibility automation to obtain protected content.
+- If a messaging app does not expose a supported integration or required permission, explain the limitation and provide a safe handoff to that app. Do not imply universal access to every chat application.
+- Protect chat content as sensitive personal data. Minimize collection, keep access scoped to the user's request, avoid uploading conversation contents unless necessary and authorized, and provide clear deletion/retention controls.
+
+43.2 Chat media and attachment management
+- Provide a unified, searchable view of user-authorized media and files shared in supported conversations, with the originating application, conversation, sender where available, date and file type clearly identified.
+- Support filtering and search across permitted images, videos, audio, voice notes, documents, links and other attachments.
+- Preview supported media and documents without silently downloading or forwarding them. Show file size, format, source and download status where available.
+- Let the user save selected attachments to an approved device folder or assistant library, organize them into folders or collections, rename them and remove assistant-managed copies.
+- Detect likely duplicate attachments using reliable file hashes or comparison methods; show the source locations and ask before deleting or consolidating any copy.
+- Provide media actions such as image resizing, compression, OCR, translation, transcription, video summarization, audio extraction and supported format conversion. Preserve the original file and create a separate output unless the user explicitly chooses otherwise.
+- Allow the user to share or forward selected media through supported applications only after showing the destination, recipient/conversation and selected files and obtaining required approval.
+- Warn about suspicious, executable or potentially unsafe attachments using trusted scanning signals. Do not automatically execute, install or open risky files.
+- Preserve source attribution and message context when saving attachments where practical, without copying unrelated private conversation content.
+- Respect disappearing messages, view-once media, restricted downloads, copyright and application rules; never circumvent controls intended to prevent saving or redistribution.
+
+43.3 Media application control and media library management
+- Provide a media control centre for supported music, podcast, audiobook, video player, gallery, camera, editing and streaming applications.
+- Let the user discover and launch installed supported media apps, inspect their available controls and switch between them without claiming control over unsupported app functions.
+- Support playback controls where exposed by Android media sessions or official APIs: play, pause, resume, stop, seek, skip, previous/next, volume where permitted, playback speed where supported and output selection where available.
+- Manage supported playlists, queues, favorites, listening/watch history and user-created collections through official app features or authorized local media libraries.
+- Provide a unified media library for user-authorized local photos, videos, music, recordings and documents, with search, tags, albums, folders, dates, file types and metadata where available.
+- Support media organization tasks such as sorting, grouping, renaming, moving, tagging, identifying duplicates and finding large files. Preview all proposed bulk changes and require confirmation before destructive or broad operations.
+- Offer supported media processing: image crop/resize/compress, photo enhancement, video trim/merge/compress, audio trim/convert, subtitles/captions, transcription, thumbnail generation and metadata inspection. Clearly disclose quality loss or unsupported codecs.
+- Support media creation workflows such as photo collections, slideshows, narrated videos, presentations and export to user-selected formats, including validation of output playback and file integrity.
+- Let the user search their authorized library using natural language, such as "find the video I saved last week" or "show large PDF files", using only indexed locations the user has granted access to.
+- Provide storage insights by media category, app or folder where Android exposes the information. Distinguish assistant-managed files, app-owned media and protected app-private data.
+- Support user-approved backup, transfer and restore of selected media, with integrity checks, progress, duplicate handling and clear destination information.
+- Provide privacy controls for sensitive albums, private folders and hidden-media handling only through supported Android/app mechanisms. Do not promise to conceal data from the operating system, backups or other users where that is not guaranteed.
+- Respect subscription, DRM, copyright, regional access and streaming-service restrictions. Do not extract protected streams, bypass DRM, download restricted content or redistribute media without authorization.
+
+43.4 Cross-chat and media workflows
+- Allow the user to request multi-step workflows that combine supported messaging and media functions, such as finding a document shared in a selected chat, verifying its contents, saving a copy to a chosen folder and preparing a summary.
+- Another example: locate user-selected photos from a conversation, organize copies into an album, create a slideshow and prepare it for sharing.
+- Keep every step scoped to the selected accounts, conversations, media and destination. Show a review before sending, forwarding, publishing, deleting or externally sharing content.
+- Maintain provenance linking each saved or processed item to its source application and conversation where practical and authorized.
+- Verify each operation using observable destination state; distinguish drafted, queued, downloaded, saved, converted, sent, forwarded and deleted states.
+- Support pause, cancel, manual takeover and Emergency Stop. Report operations that could not be interrupted and do not promise reversal of completed sends or deletions.
+
+43.5 Acceptance and privacy requirements
+- Test integrations separately for each supported app, version, account type, Android version and permission scope. Maintain an explicit compatibility matrix.
+- Verify account separation so messages, attachments and media from different accounts are never accidentally mixed or sent from the wrong identity.
+- Test recipient confirmation, group/bulk-send safeguards, duplicate handling, disappearing/view-once media restrictions, unsupported integrations and revoked permissions.
+- Verify no unauthorized reading of protected chats, no bypass of app locks/encryption/DRM, no silent upload or forwarding, and no destructive bulk media operation without confirmation.
+- Test file integrity, metadata handling, conversion quality, storage reporting, backup/restore and partial failure recovery.
+- Clearly label features as available, partially supported or unavailable per connected app. Never claim that every messaging or media application can be fully controlled.
+
+END OF MULTI-CHAT, MESSAGING AND MEDIA APPLICATION MANAGEMENT
