@@ -186,3 +186,20 @@ P. USER-DIRECTED DEVICE CONTROL, SECURITY CHECKS AND CLEANUP
 [NOT_STARTED] Explicit approval before deleting user files, uninstalling apps or changing security-sensitive settings.
 [NOT_STARTED] Post-action verification, partial-failure reporting and Emergency Stop handling.
 [NOT_STARTED] No root requirement, lock-screen bypass, silent permission grant, cross-app sandbox access or silent system-file deletion.
+
+
+
+Q. DOCUMENT DETAIL VERIFICATION AND FORM CONSISTENCY
+[NOT_STARTED] Mandatory document verification checkpoint before using extracted document details in forms or other documents.
+[NOT_STARTED] Identify document type, purpose, readability, completeness and relevance to the requested task.
+[NOT_STARTED] Extract task-relevant fields and label source, OCR confidence and verification status.
+[NOT_STARTED] Cross-check names, dates, addresses, qualifications, marks, identifiers and other relevant details across supplied documents and user-confirmed information.
+[NOT_STARTED] Detect and clearly report mismatches, missing pages, unreadable fields, expired documents and inconsistent values.
+[NOT_STARTED] Use issuing-authority verification routes where available; distinguish visual/OCR checks from proof of authenticity.
+[NOT_STARTED] Field-by-field user review and confirmation before document-derived details are entered into consequential forms.
+[NOT_STARTED] Verify form fields and attachments match the confirmed source documents and official requirements.
+[NOT_STARTED] Explicit user approval before declarations, submission, payment or external sharing.
+[NOT_STARTED] Document creation/editing/conversion checks for text, numbers, tables, formulas, page order, layout and missing content.
+[NOT_STARTED] Preserve unmodified originals, summarize edits and prevent fabricated credentials, signatures, seals or official endorsements.
+[NOT_STARTED] Privacy minimization, sensitive identifier masking where practical, and authorized retention/deletion controls.
+[NOT_STARTED] Pause on unreadable, incomplete or conflicting evidence instead of guessing; clearly report automated-check limitations.
