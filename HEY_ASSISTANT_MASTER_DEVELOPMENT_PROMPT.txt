@@ -1228,3 +1228,67 @@ This section consolidates specific requirements stated in earlier product discus
 - Files: library and device saves are independently verified and failure states are accurate.
 
 END OF RECOVERED REQUIREMENTS
+
+
+======================================================================
+39. MULTI-APPLICATION ACCESS, EMERGENCY STOP AND VISUAL EXPORT
+======================================================================
+
+39.1 Multi-application access and task execution
+- Hey Assistant should be able to work across multiple supported applications on the user's Android device, not only inside its own app.
+- Maintain an application integration registry describing each supported app, integration method, available actions, permission scopes, authentication requirements, platform/version constraints and known limitations.
+- Prefer official application APIs, OAuth-authorized connectors, Android intents/deep links, documented SDKs and user-approved browser automation.
+- Where a narrowly scoped Android AccessibilityService integration is genuinely necessary and policy-compliant, explain its purpose, obtain explicit user enablement, expose a clear on/off control and limit collection/action to the declared function. Never treat it as universal permission to control all apps.
+- Do not silently read private app content, intercept credentials, bypass app security, defeat user consent or circumvent Android/Google Play policies.
+- Before an app integration is used, show the app identity and relevant access scope. Let users inspect, disable and revoke integrations.
+- For unsupported apps, unavailable actions, authentication walls or unsafe workflows, explain the limitation and provide a manual handoff/takeover path.
+- Multi-app workflows must retain a single task ID, ordered action history, per-app permission checks, checkpoints, error states and verification evidence.
+- Sensitive actions within any app remain subject to the approval gateway in Section 2.
+
+39.2 Emergency Stop — independent global safety control
+- Provide a prominent Emergency Stop control in the live assistant interface and, where supported, in the floating Focus Mode/task control surface.
+- Emergency Stop is distinct from Pause, Stop Task, Cancel Task and End Voice Session.
+- On activation, immediately:
+  1. Stop assistant speech/audio output and active narration.
+  2. Stop microphone capture and camera/video capture controlled by Hey Assistant.
+  3. Block initiation of new agent runs and new tool/app/browser actions.
+  4. Send cancellation/abort signals to active agents, browser sessions and integrations.
+  5. Stop or revoke active automation control where the integration supports it.
+  6. Cancel queued actions that have not started.
+  7. Prevent automatic resumption or retries until the user explicitly chooses to resume or start a new task.
+  8. Persist the emergency-stop event and report which operations actually stopped.
+- Emergency Stop must be reachable without navigating through menus and must not depend on successful AI interpretation or voice recognition.
+- The emergency control path should be implemented in the client and backend orchestration/control plane so that a failure of the conversational model does not prevent a stop request.
+- If network connectivity is lost, immediately stop locally controllable capture, playback and device-side automation; queue a signed/authenticated cancellation signal for server-side jobs when connectivity returns. Clearly show that remote cancellation is pending/unconfirmed rather than claiming it succeeded.
+- Explain that already-submitted external actions, completed purchases, sent messages or other irreversible operations cannot necessarily be undone. Emergency Stop must not falsely claim rollback.
+- After activation, show an emergency-stop summary: stopped, cancellation requested, still running/unreachable, completed before stop, and actions requiring user follow-up.
+- Require an explicit user action to resume. Do not auto-resume after app restart, network recovery or model reconnection.
+- Test Emergency Stop under model hang, browser/tool hang, network loss, process recreation, active microphone/camera use, queued tasks, concurrent agents and multi-app execution.
+- Keep emergency-stop auditing privacy-minimized and tamper-evident where feasible.
+
+39.3 Visual explanation export
+- Every eligible visual explanation/presentation must expose a clear Download/Export action after the explanation is generated. Export may also be available during presentation where the current content is in a valid export state.
+- Supported target formats for this requirement:
+  A. PowerPoint Open XML presentation: .pptx
+  B. Matroska video container: .mkv
+- PPTX export should preserve editable slide content where technically possible, including headings, explanatory text, diagrams, charts, tables, images, captions, source references and speaker notes where supported.
+- MKV export should render the visual explanation as a playable video sequence, with scene/slide timing, transitions where selected, narration where available, captions/subtitles where selected, and audio/video tracks encoded using codecs supported by the chosen export pipeline and playback target.
+- The user may choose PPTX or MKV. Do not silently substitute a different format. If a requested format cannot be generated on the current device/server, explain the limitation and offer a supported alternative for explicit selection.
+- Export options may include language, narration on/off, captions, aspect ratio, quality/resolution, slide/scene duration and inclusion of citations/source list. Use sensible defaults but make material choices visible.
+- Maintain a common structured visual-document model so the same explanation can produce both editable slides and a rendered video without reconstructing content separately.
+- Export pipeline: validate source content -> create presentation/video timeline -> render -> package -> verify file/container and required streams/content -> store -> expose download.
+- PPTX validation must verify that the file is a valid readable Office Open XML package and that expected slides/assets are present.
+- MKV validation must verify the Matroska container, expected duration, video stream, audio stream when narration is requested, subtitle stream when requested, and successful decoding/sample playback.
+- Show real export progress and errors. Do not fabricate progress or mark a file ready before validation.
+- Keep export file metadata, format, size, duration/page count, checksum, creation time and validation result in the file library.
+- Apply file privacy, retention, access and download controls to exported content. Citations and attribution must remain attached where applicable.
+
+39.4 Visual explanation export acceptance tests
+- Generate an explanation with text, diagrams, charts, tables and references; verify PPTX opens and expected content is editable/present.
+- Generate the same explanation as MKV; verify container, duration, video playback and narration/caption tracks when requested.
+- Test long explanations, missing media, interrupted rendering, insufficient storage, network loss, retry and cancellation.
+- Confirm Download/Export is unavailable or clearly disabled while required content is incomplete or invalid.
+- Confirm exported files are listed with accurate metadata and can be downloaded/opened.
+- Confirm export does not remove or alter the original visual explanation or its research evidence.
+
+END OF MULTI-APPLICATION AND VISUAL EXPORT REQUIREMENTS
