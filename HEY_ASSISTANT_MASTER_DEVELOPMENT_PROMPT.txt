@@ -1142,3 +1142,89 @@ Hey Assistant is ready for a release milestone only when the relevant scope demo
 Build Hey Assistant incrementally, with high engineering quality, strong privacy, clear evidence and a consistent user experience.
 
 END OF MASTER PROMPT
+
+
+======================================================================
+38. RECOVERED REQUIREMENTS FROM EARLIER HEY ASSISTANT CONVERSATIONS
+======================================================================
+
+This section consolidates specific requirements stated in earlier product discussions. It supplements the relevant sections above and must be reflected in UX flows, API contracts, task state models, permissions, tests and acceptance criteria. It does not mean these capabilities are implemented.
+
+38.1 Voice OFF must not disable the assistant
+- Provide an explicit Voice ON/OFF setting and a clear in-session voice control.
+- When Voice is OFF, the user must still be able to type, use the camera, choose images/videos/documents/PDFs from the gallery or file picker, conduct research, receive text and visual explanations, generate files and manage tasks.
+- Voice OFF disables voice capture and/or spoken output according to the selected setting; it must not disable unrelated capabilities or revoke camera/file permissions.
+- Show the actual microphone/session state. Do not keep listening or recording after voice has been disabled or the session has ended.
+- Test Voice OFF independently from Android microphone permission, camera permission and file access.
+
+38.2 Explicit task execution controls and user takeover
+- Every long-running or externally interacting task must expose appropriate controls: Pause, Resume, Stop/Cancel and Take Over.
+- Pause must stop or checkpoint supported execution safely and preserve task state. Resume must continue from a verified checkpoint, not blindly repeat completed actions.
+- Stop/Cancel must cancel pending work and signal active agents/tools where supported; report any external action that cannot be undone.
+- Take Over must stop AI interaction with the controlled browser/app workflow where possible, hand the current visible state and concise task context to the user, and prevent the agent from continuing to act until the user explicitly returns control.
+- Provide a browser/task preview showing the current task, current step, target domain/app, completed actions, pending actions and approval requests where technically supported.
+- Clearly distinguish Pause, Stop, Take Over and End Voice Session; ending a voice session must not silently cancel an independently running task unless the user chooses that behaviour.
+- Record control transitions and ownership changes in the task audit history.
+
+38.3 Controlled browser and supported-app execution
+- Voice-created tasks may be executed through the approved browser agent or supported application integrations.
+- Do not promise arbitrary control of every installed Android application.
+- Prefer official APIs, OAuth, approved connectors, Android intents/deep links and documented integration surfaces.
+- Do not rely on AccessibilityService as a universal mechanism for autonomous app control. Any accessibility-based feature must have a narrowly defined, transparent, policy-compliant purpose and explicit user enablement; it must not be represented as unrestricted app automation.
+- If an app or workflow is unsupported or cannot be controlled safely, explain the limitation and provide a user takeover/manual continuation path.
+- Verify the target application/domain and the result of each consequential step.
+
+38.4 Secure shopping checkout and payment handoff
+- The assistant may research products, compare merchants and prepare a proposed order.
+- Before checkout, show the exact selected product/variant, quantity, merchant/domain, total price and charges, delivery destination and relevant order details.
+- Obtain explicit final approval before placing the order or initiating payment.
+- PIN, CVV, OTP, banking authentication and payment-provider secrets must be entered directly by the user in the merchant or trusted payment-provider interface. The assistant must not request them in chat, capture them for memory, store them, transmit them to agents or write them to logs.
+- Hand off to the official secure checkout/payment UI when authentication is required. Resume only after the user returns and the merchant/provider outcome can be verified.
+- Never claim an order or payment succeeded without an authoritative confirmation from the merchant/payment provider. Explain pending, declined, cancelled and unknown outcomes separately.
+
+38.5 Multimodal input and output continuity
+- Accept user-authorized inputs from live camera capture, recorded video, device gallery/photo picker, document picker, PDF and supported file formats, as well as typed and voice instructions.
+- The user may combine inputs in one task, for example a spoken question plus a camera image and a PDF.
+- Determine the requested operation from the user's instruction and selected media; supported operations may include OCR, extraction, translation, image/video understanding, comparison, research, explanation, visual presentation and file generation.
+- Ask only when the intended operation or a required detail is materially ambiguous. Do not assume every uploaded image or document should be saved permanently.
+- Keep source references and relationships between input assets, extracted content, research findings, visuals and generated deliverables.
+
+38.6 Focus Mode and task continuity
+- The floating Focus Mode is a companion surface for an active assistant/task session, not a separate assistant with disconnected state.
+- Users must be able to minimize the visual panel while a permitted task continues, reopen it, inspect progress and return to the originating app when supported.
+- Preserve the active task ID, current step, conversation context, selected source files, current browser state where allowed, visual section/scroll position and narration position across supported transitions.
+- Provide a clear path back to the originating application and a way to return to the assistant workspace without losing the task.
+- Show genuine progress and waiting states; never fabricate a progress percentage or display a task as live after it has stopped or disconnected.
+
+38.7 Background execution and notification behaviour
+- Separate server-side long-running work from device-local work. Use backend job execution for suitable research/rendering tasks and Android-supported scheduling/foreground execution for device-bound work.
+- Respect Android background execution, foreground-service, notification and battery restrictions. Do not promise hidden, unlimited or uninterrupted background execution.
+- When ongoing device work legally requires a foreground service, provide the required user-visible notification and stop controls.
+- Persist task checkpoints and recover after process death, network loss or device restart only where the underlying operation supports safe recovery.
+- A task may continue after a voice session ends only when its task policy, permissions and execution environment allow it; communicate that state clearly.
+
+38.8 Account, login and entitlement continuity
+- Support the planned sign-in methods: Google, Apple where supported, email/password and mobile verification, subject to platform and provider requirements.
+- Maintain a permanent internal user identity and link verified sign-in methods without silently merging accounts solely because email strings match.
+- A purchased access key or subscription must be validated server-side and linked to the user's account entitlement, not merely stored as a local device flag.
+- Define permitted multi-device use, active-device/session management, entitlement restoration after reinstall, revocation, expiry and refund handling.
+- Treat access keys as activation credentials, never as passwords. Store only secure hashes or equivalent protected representations server-side; never expose generated key material in logs.
+
+38.9 Dual file delivery must be verified
+- For outputs configured for both destinations, save to the Hey Assistant file library and the user-selected device location.
+- Use Android Storage Access Framework or MediaStore according to the file type and current Android rules; do not assume broad filesystem access.
+- Verify each destination independently. Record separate states such as library_saved, device_save_pending, device_saved or device_save_failed.
+- Show the exact filename, format, size and destination where available. Do not say “saved to device” until the platform confirms the save.
+- If one destination fails, preserve the successfully saved copy and clearly offer a retry for the failed destination.
+
+38.10 Acceptance tests for these recovered requirements
+- Voice OFF: typed prompt, camera capture, gallery image, video, PDF input, research, visual output and file generation remain usable where their own permissions/capabilities are available.
+- Task controls: pause/resume without duplicate actions; stop/cancel; take over; return control; preserve task state; report irreversible actions honestly.
+- App control: unsupported app produces a safe explanation and manual handoff; no universal AccessibilityService dependency.
+- Checkout: user approval is required; PIN/CVV/OTP are never requested from or retained by the assistant; merchant confirmation is verified.
+- Focus Mode: minimize/reopen/return-to-app preserves supported task and visual state.
+- Background work: process/network interruption recovery is tested, with required Android notifications and truthful status.
+- Entitlements: account restoration, multi-device policy, key revocation and reinstall behaviour are server-verified.
+- Files: library and device saves are independently verified and failure states are accurate.
+
+END OF RECOVERED REQUIREMENTS
